@@ -1,7 +1,7 @@
 {
- "checkedAt": "2026-12-06T03:24:17.213Z",
+ "checkedAt": "2026-12-07T03:43:48.217Z",
  "boxPrices": {
-  "updated": "2026-12-05T20:04:37+0000",
+  "updated": "2026-12-06T20:05:18+0000",
   "found": 12,
   "of": 12
  },
@@ -238,7 +238,7 @@
    }
   ]
  },
- "cardPricesUpdated": "2026-12-05T15:42:07.304Z",
+ "cardPricesUpdated": "2026-12-06T15:42:06.715Z",
  "pokemonCount": 1025,
  "problems": []
 }
