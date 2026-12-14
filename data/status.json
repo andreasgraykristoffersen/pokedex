@@ -1,13 +1,13 @@
 {
- "checkedAt": "2026-12-13T09:45:01.053Z",
+ "checkedAt": "2026-12-14T10:08:06.199Z",
  "boxPrices": {
-  "updated": "2026-12-12T20:06:23+0000",
+  "updated": "2026-12-13T20:06:24+0000",
   "found": 12,
   "of": 12
  },
- "cardPricesUpdated": "2026-12-12T12:23:52.470Z",
+ "cardPricesUpdated": "2026-12-13T12:23:52.796Z",
  "pokemonCount": 1025,
  "problems": [
-  "Card databases: 500 https://api.pokemontcg.io/v2/sets?pageSize=250&orderBy=-releaseDate&select=id,name,releaseDate,total"
+  "Card databases: 502 https://api.pokemontcg.io/v2/sets?pageSize=250&orderBy=-releaseDate&select=id,name,releaseDate,total"
  ]
 }
